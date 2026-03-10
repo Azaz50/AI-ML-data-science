@@ -1,0 +1,10 @@
+a = int(input("enter first number: "))
+b = int(input("enter second number: "))
+
+print("sum of two numbers is", a+b)
+print("difference of two numberes is", a-b)
+print("product of two numbers is", a*b)
+print("Quatient of two numbers is", a/b)
+print("Remainder of two numbers is", a%b)
+print("power of two numbers is", a**b)
+print("floor division of two numbers is", a//b)
